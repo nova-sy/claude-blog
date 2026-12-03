@@ -1,7 +1,7 @@
 {
   "name": "claude-blog",
   "displayName": "Claude Blog",
-  "description": "AI-powered blog skill suite: 32 skill directories (1 orchestrator + 31 sub-skills) and 5 agents to write, rewrite, audit, and optimize content for Google rankings and AI citations (GEO/AEO). Includes the FLOW framework, topic clusters, multilingual publishing, Google API integration, personas, fact-checking, NotebookLM research, Gemini TTS narration, image generation, and 100-point scoring.",
+  "description": "AI-powered blog skill suite: 33 skill directories (1 orchestrator + 31 sub-skills + blog-lite) and 5 agents to write, rewrite, audit, and optimize content for Google rankings and AI citations (GEO/AEO). Includes the FLOW framework, topic clusters, multilingual publishing, Google API integration, personas, fact-checking, NotebookLM research, Gemini TTS narration, image generation, and 100-point scoring. blog-lite is a trimmed write-only fork: same standards, no images, links, charts or delivery gates.",
   "version": "2.4.0",
   "author": {
     "name": "AgriciDaniel",

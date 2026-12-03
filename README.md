@@ -130,6 +130,8 @@ The platform is detected for you (Next.js MDX, Astro, Hugo, Jekyll, WordPress, G
 
 30 commands in six groups. Open one to see what is inside; the full reference is in [`docs/COMMANDS.md`](docs/COMMANDS.md).
 
+> **Trimmed fork: `/blog-lite <topic>`.** [`skills/blog-lite/`](skills/blog-lite/) writes one article with the same standards as `blog-write` and none of the delivery machinery: no images, charts, video, internal or external links, hero, render, or gates. Use it when the post is plain text and the review loop costs more than it returns. `skills/blog-lite/SKILL.md` lists exactly what was removed from `blog-write`.
+
 <details>
 <summary><b>Write and shape</b> (7 commands)</summary>
 <br />
